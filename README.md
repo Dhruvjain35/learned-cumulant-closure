@@ -5,6 +5,8 @@
 **The standard approximation misses this burst of light by about 30%.<br>
 A small, physics-constrained neural network gets it within 1.5%, on 30 systems it never saw.**
 
+**Dhruv Jain** &nbsp;·&nbsp; mentor and research partner **Shravan Kumar Sharma** (PhD candidate, Notre Dame)
+
 [**Live demo**](https://dhruvjain35.github.io/learned-cumulant-closure/) &nbsp;|&nbsp;
 [The result](#the-result) &nbsp;|&nbsp;
 [How it works](#how-it-works) &nbsp;|&nbsp;
@@ -187,7 +189,7 @@ The network was trained on systems of up to five atoms. Past that, the reference
   before they ran. Protocols are in [`docs/PROTOCOL.md`](docs/PROTOCOL.md), and
   [`docs/HISTORY_PROVENANCE.md`](docs/HISTORY_PROVENANCE.md) says, analysis by analysis, which ones were
   pre-registered and which weren't.
-- **Reproduced outside, in another language.** A researcher at Notre Dame's Center for Research Computing re-ran
+- **Reproduced outside, in another language.** Shravan Kumar Sharma (University of Notre Dame) re-ran
   the baseline (the second-order overshoot) from [`replicate_cumulant.jl`](replicate_cumulant.jl) in
   QuantumCumulants.jl. All six cells returned the overshoot, and the exact peaks matched the Python reference to
   within 4×10⁻⁴. The learned closure itself hasn't been run outside yet; [`portable_v7/`](portable_v7/) is the
@@ -294,7 +296,9 @@ commits in this history, so the order of protocols and results can be checked di
 Cite via [`CITATION.cff`](CITATION.cff) (GitHub's "Cite this repository" button). Physics and methods references
 are in [`references.bib`](references.bib). The code is MIT licensed; see [`LICENSE`](LICENSE).
 
-## Author
+## Team
 
-Dhruv Jain ([dhruvj.vercel.app](https://dhruvj.vercel.app)). The second-order baseline was re-run in a
-separate Julia codebase by a researcher at Notre Dame's Center for Research Computing.
+| | Affiliation | Role |
+|:--|:--|:--|
+| **Dhruv Jain** ([dhruvj.vercel.app](https://dhruvj.vercel.app)) | Emerson High School, Frisco, TX | Project lead: the learned closure, the engines and baselines, the evaluations and analyses, and the manuscript. |
+| **Shravan Kumar Sharma** | PhD candidate, Department of Chemistry and Biochemistry, University of Notre Dame | Mentor and research partner. Reviewed the model formulation, confirmed the decoherence-rate convention, built his own two-atom QuantumCumulants construction, and re-ran the second-order baseline in a separate Julia codebase at Notre Dame's Center for Research Computing. |
